@@ -1,0 +1,7 @@
+{
+  "fields": [
+    {"text": "SAMPLE ORGANIZATION", "xpath": "/document/organization"},
+    {"text": "DEMO-0001", "xpath": "/document/reference"},
+    {"text": "2026-01-01", "xpath": "/document/date"}
+  ]
+}
