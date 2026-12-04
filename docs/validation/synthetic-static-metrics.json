@@ -1,0 +1,20 @@
+{
+  "dpi": 144,
+  "pages": [
+    {
+      "mean_absolute_error_255": 0.05842999026209811,
+      "pixels_over_16_percent": 0.012481844589687726,
+      "crops": {
+        "header": {
+          "mean_absolute_error_255": 0.03466351633738602,
+          "pixels_over_16_percent": 0.014247720364741642
+        },
+        "references": {
+          "mean_absolute_error_255": 0.10157912234042553,
+          "pixels_over_16_percent": 0.09724069148936171
+        }
+      }
+    }
+  ],
+  "inputs_unchanged": true
+}

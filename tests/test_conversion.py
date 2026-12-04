@@ -69,6 +69,9 @@ class ConversionTests(unittest.TestCase):
                          ("200pt", "400pt"))
         self.assertTrue(fo.xpath("//svg:path", namespaces=ns))
         self.assertEqual(layout["pages"][1]["width_pt"], 200)
+        self.assertEqual(layout["pages"][1]["rotation"], 90)
+        second = next(f for f in layout["fields"] if f['page'] == 2)
+        self.assertEqual(second['baseline'], [150, 25])
 
     def test_scan_is_preserved_and_reported(self):
         with pymupdf.open(self.pdf) as original:

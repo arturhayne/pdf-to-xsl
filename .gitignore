@@ -7,3 +7,4 @@ venv/
 output/
 *.pdf
 .DS_Store
+/tmp/

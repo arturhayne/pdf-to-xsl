@@ -1,0 +1,40 @@
+{
+  "fields": [
+    {
+      "text": "PHONE-OLD",
+      "xpath": "/document/phone"
+    },
+    {
+      "text": "FAX-OLD",
+      "xpath": "/document/fax"
+    },
+    {
+      "text": "WORK-OLD",
+      "xpath": "/document/work_order"
+    },
+    {
+      "text": "ILLUSTRATIVE FIRST",
+      "xpath": "/document/remarks/remark"
+    },
+    {
+      "text": "HDN-OLD",
+      "xpath": "/document/hdn"
+    },
+    {
+      "text": "CDN-OLD",
+      "xpath": "/document/cdn"
+    },
+    {
+      "text": "CLIENT-OLD",
+      "xpath": "/document/client"
+    },
+    {
+      "text": "ORDER-OLD",
+      "xpath": "/document/customer_order"
+    },
+    {
+      "text": "NRD-OLD",
+      "xpath": "/document/nrd"
+    }
+  ]
+}
