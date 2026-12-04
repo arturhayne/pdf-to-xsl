@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document>
+  <phone>55(00)-0000-1234</phone>
+  <fax>55(00)-0000-5678</fax>
+  <work_order>WO-2026-01</work_order>
+  <hdn>10001</hdn>
+  <cdn>20002</cdn>
+  <client>CLIENTE FICTÍCIO LTDA.</client>
+  <customer_order>CO-30003</customer_order>
+  <remarks>
+    <remark>Observações longas: o motor foi reparado, inspecionado e ensaiado conforme o manual aplicável. Este parágrafo repete palavras para demonstrar a quebra automática de linha dentro de uma região explícita, preservando tamanho, peso e acentuação, sem reduzir a fonte nem cortar o texto.</remark>
+    <remark>Segunda observação independente: manutenção concluída. Referências próximas devem manter espaçamento compacto e valores em fonte normal.</remark>
+  </remarks>
+  <nrd>The work described herein is approved for return to service under the explicitly supplied regulation.</nrd>
+  <approved>false</approved>
+  <other>true</other>
+</document>

@@ -1,0 +1,591 @@
+{
+  "fields": [
+    {
+      "text": "PHONE-OLD",
+      "xpath": "/document/phone",
+      "render": "fo",
+      "font_size": 7,
+      "wrap": false,
+      "name": "phone"
+    },
+    {
+      "text": "FAX-OLD",
+      "xpath": "/document/fax",
+      "render": "fo",
+      "font_size": 7,
+      "wrap": false,
+      "name": "fax"
+    },
+    {
+      "text": "WORK-OLD",
+      "xpath": "/document/work_order",
+      "render": "fo",
+      "font_size": 8,
+      "wrap": false,
+      "align": "center",
+      "name": "work-order"
+    },
+    {
+      "fragments": [
+        {
+          "text": "ILLUSTRATIVE FIRST"
+        },
+        {
+          "text": "ILLUSTRATIVE SECOND"
+        }
+      ],
+      "render": "fo",
+      "xpath": ".",
+      "repeat": "/document/remarks/remark",
+      "font_size": 7,
+      "line_height": 9,
+      "space_after": 2,
+      "name": "remarks"
+    },
+    {
+      "fragments": [
+        {
+          "text": "HDN"
+        },
+        {
+          "text": "HDN-OLD"
+        },
+        {
+          "text": "CDN"
+        },
+        {
+          "text": "CDN-OLD"
+        },
+        {
+          "text": "CLIENTE"
+        },
+        {
+          "text": "CLIENT-OLD"
+        },
+        {
+          "text": "ORDEM DO CLIENTE"
+        },
+        {
+          "text": "ORDER-OLD"
+        }
+      ],
+      "render": "fo",
+      "font_family": "Helvetica",
+      "font_size": 7,
+      "font_weight": "normal",
+      "line_height": 10,
+      "wrap": false,
+      "runs": [
+        {
+          "text": "HDN: ",
+          "font_family": "Helvetica",
+          "font_size": 8,
+          "font_weight": "bold"
+        },
+        {
+          "xpath": "/document/hdn",
+          "font_size": 7,
+          "font_weight": "normal",
+          "gap_after": 14
+        },
+        {
+          "text": "CDN: ",
+          "font_family": "Helvetica",
+          "font_size": 8,
+          "font_weight": "bold"
+        },
+        {
+          "xpath": "/document/cdn",
+          "font_size": 7,
+          "font_weight": "normal",
+          "gap_after": 14
+        },
+        {
+          "text": "CLIENTE: ",
+          "font_family": "Helvetica",
+          "font_size": 8,
+          "font_weight": "bold"
+        },
+        {
+          "xpath": "/document/client",
+          "font_size": 7,
+          "font_weight": "normal",
+          "gap_after": 14
+        },
+        {
+          "text": "ORDEM DO CLIENTE: ",
+          "font_family": "Helvetica",
+          "font_size": 8,
+          "font_weight": "bold"
+        },
+        {
+          "xpath": "/document/customer_order",
+          "font_size": 7,
+          "font_weight": "normal"
+        }
+      ],
+      "name": "references"
+    },
+    {
+      "text": "NRD-OLD",
+      "xpath": "/document/nrd",
+      "render": "fo",
+      "font_size": 7,
+      "line_height": 9,
+      "name": "note"
+    },
+    {
+      "text": "CHECK-A",
+      "xpath": "/document/approved = 'true'",
+      "render": "fo",
+      "type": "checkbox",
+      "font_family": "DejaVu Sans",
+      "font_size": 10,
+      "line_height": 12,
+      "remove_graphics": [
+        "p1-g0008",
+        "p1-g0009",
+        "p1-g0010"
+      ],
+      "name": "option-a"
+    },
+    {
+      "text": "CHECK-B",
+      "xpath": "/document/other = 'true'",
+      "render": "fo",
+      "type": "checkbox",
+      "font_family": "DejaVu Sans",
+      "font_size": 10,
+      "line_height": 12,
+      "name": "option-b"
+    }
+  ],
+  "layout": {
+    "attributes": {
+      "font-family": "Helvetica",
+      "font-size": "7pt",
+      "line-height": "9pt"
+    },
+    "styles": {
+      "cell": {
+        "border": "0.5pt solid black",
+        "padding": "3pt"
+      },
+      "caption": {
+        "font-size": "8pt",
+        "font-weight": "bold",
+        "line-height": "10pt"
+      },
+      "value": {
+        "font-size": "7pt",
+        "font-weight": "normal"
+      },
+      "title": {
+        "font-size": "14pt",
+        "line-height": "17pt",
+        "font-weight": "bold",
+        "text-align": "center"
+      }
+    },
+    "pages": [
+      {
+        "page": 1,
+        "margin": 20,
+        "content": [
+          {
+            "table": {
+              "columns": [
+                "38%",
+                "42%",
+                "20%"
+              ],
+              "rows": [
+                {
+                  "attributes": {},
+                  "cells": [
+                    {
+                      "style": "cell",
+                      "attributes": {
+                        "number-columns-spanned": "3"
+                      },
+                      "content": [
+                        {
+                          "source": {
+                            "text": "Peça / número / quantidade"
+                          },
+                          "style": "caption"
+                        },
+                        {
+                          "source": {
+                            "text": "ENGINE - TEST-001 - 1"
+                          },
+                          "style": "value"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "attributes": {},
+                  "cells": [
+                    {
+                      "style": "cell",
+                      "attributes": {
+                        "number-columns-spanned": "3"
+                      },
+                      "content": [
+                        {
+                          "source": {
+                            "text": "12. Observações (Remarks)"
+                          },
+                          "style": "caption"
+                        },
+                        {
+                          "field": "remarks"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "attributes": {},
+                  "cells": [
+                    {
+                      "style": "cell",
+                      "attributes": {
+                        "number-columns-spanned": "3"
+                      },
+                      "content": [
+                        {
+                          "field": "references"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "attributes": {},
+                  "cells": [
+                    {
+                      "style": "cell",
+                      "attributes": {
+                        "number-columns-spanned": "3"
+                      },
+                      "content": [
+                        {
+                          "field": "note"
+                        },
+                        {
+                          "source": {
+                            "text": "Partes com vida limitada devem ser acompanhadas de histórico de manutenção."
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "attributes": {
+                    "height": "64pt"
+                  },
+                  "cells": [
+                    {
+                      "style": "cell",
+                      "attributes": {
+                        "background-color": "#dddddd"
+                      },
+                      "content": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "style": "cell",
+                      "attributes": {
+                        "number-columns-spanned": "2"
+                      },
+                      "content": [
+                        {
+                          "table": {
+                            "columns": [
+                              "8%",
+                              "42%",
+                              "8%",
+                              "42%"
+                            ],
+                            "rows": [
+                              {
+                                "attributes": {},
+                                "cells": [
+                                  {
+                                    "content": [
+                                      {
+                                        "field": "option-a"
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "content": [
+                                      {
+                                        "source": {
+                                          "text": "Opção A"
+                                        }
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "content": [
+                                      {
+                                        "field": "option-b"
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "content": [
+                                      {
+                                        "source": {
+                                          "text": "Opção B"
+                                        }
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "attributes": {},
+                  "cells": [
+                    {
+                      "style": "cell",
+                      "attributes": {
+                        "number-columns-spanned": "3"
+                      },
+                      "content": [
+                        {
+                          "source": {
+                            "text": "Documento fictício para testar tipografia, acentuação e posicionamento."
+                          }
+                        },
+                        {
+                          "table": {
+                            "columns": [
+                              "24%",
+                              "56%",
+                              "20%"
+                            ],
+                            "rows": [
+                              {
+                                "attributes": {},
+                                "cells": [
+                                  {
+                                    "content": [
+                                      {
+                                        "source": {
+                                          "text": "Mixed bold label:"
+                                        }
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "content": [
+                                      {
+                                        "source": {
+                                          "text": "normal value"
+                                        }
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "content": [
+                                      {
+                                        "image": "p1-image_1",
+                                        "attributes": {
+                                          "content-width": "20pt",
+                                          "content-height": "20pt"
+                                        }
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "source": {
+                            "text": "Ênfase em itálico"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "header": [
+                {
+                  "attributes": {},
+                  "cells": [
+                    {
+                      "style": "cell",
+                      "attributes": {
+                        "number-columns-spanned": "3"
+                      },
+                      "content": [
+                        {
+                          "source": {
+                            "text": "FORMULÁRIO - EXEMPLO FICTÍCIO"
+                          },
+                          "style": "title"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "attributes": {},
+                  "cells": [
+                    {
+                      "style": "cell",
+                      "attributes": {},
+                      "content": [
+                        {
+                          "source": {
+                            "text": "4. Empresa (Organization)"
+                          },
+                          "style": "caption"
+                        },
+                        {
+                          "source": {
+                            "text": "OFICINA FICTÍCIA LTDA."
+                          },
+                          "style": "value"
+                        }
+                      ]
+                    },
+                    {
+                      "style": "cell",
+                      "attributes": {},
+                      "content": [
+                        {
+                          "table": {
+                            "columns": [
+                              "55%",
+                              "45%"
+                            ],
+                            "rows": [
+                              {
+                                "cells": [
+                                  {
+                                    "content": [
+                                      {
+                                        "source": {
+                                          "text": "Rua Exemplo, 123"
+                                        }
+                                      },
+                                      {
+                                        "source": {
+                                          "text": "Petrópolis-RJ"
+                                        }
+                                      },
+                                      {
+                                        "source": {
+                                          "text": "Brasil"
+                                        }
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "content": [
+                                      {
+                                        "table": {
+                                          "columns": [
+                                            "30%",
+                                            "70%"
+                                          ],
+                                          "rows": [
+                                            {
+                                              "attributes": {},
+                                              "cells": [
+                                                {
+                                                  "content": [
+                                                    {
+                                                      "source": {
+                                                        "text": "Telefone:"
+                                                      }
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "content": [
+                                                    {
+                                                      "field": "phone"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "attributes": {},
+                                              "cells": [
+                                                {
+                                                  "content": [
+                                                    {
+                                                      "source": {
+                                                        "text": "Fax:"
+                                                      }
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "content": [
+                                                    {
+                                                      "field": "fax"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "style": "cell",
+                      "attributes": {},
+                      "content": [
+                        {
+                          "source": {
+                            "text": "5. Ordem de Serviço"
+                          },
+                          "style": "caption"
+                        },
+                        {
+                          "field": "work-order"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

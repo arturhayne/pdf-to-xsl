@@ -1,0 +1,203 @@
+{
+  "fields": [
+    {
+      "text": "PHONE-OLD",
+      "xpath": "/document/phone",
+      "render": "fo",
+      "region": {
+        "x": 545,
+        "y": 106,
+        "width": 100,
+        "height": 12
+      },
+      "font_size": 7,
+      "wrap": false
+    },
+    {
+      "text": "FAX-OLD",
+      "xpath": "/document/fax",
+      "render": "fo",
+      "region": {
+        "x": 545,
+        "y": 128,
+        "width": 100,
+        "height": 12
+      },
+      "font_size": 7,
+      "wrap": false
+    },
+    {
+      "text": "WORK-OLD",
+      "xpath": "/document/work_order",
+      "render": "fo",
+      "region": {
+        "x": 680,
+        "y": 119,
+        "width": 80,
+        "height": 12
+      },
+      "font_size": 8,
+      "wrap": false,
+      "align": "center"
+    },
+    {
+      "fragments": [
+        {
+          "text": "ILLUSTRATIVE FIRST"
+        },
+        {
+          "text": "ILLUSTRATIVE SECOND"
+        }
+      ],
+      "render": "fo",
+      "xpath": ".",
+      "repeat": "/document/remarks/remark",
+      "region": {
+        "x": 24,
+        "y": 192,
+        "width": 730,
+        "height": 105
+      },
+      "font_size": 7,
+      "line_height": 9,
+      "space_after": 2
+    },
+    {
+      "fragments": [
+        {
+          "text": "HDN"
+        },
+        {
+          "text": "HDN-OLD"
+        },
+        {
+          "text": "CDN"
+        },
+        {
+          "text": "CDN-OLD"
+        },
+        {
+          "text": "CLIENTE"
+        },
+        {
+          "text": "CLIENT-OLD"
+        },
+        {
+          "text": "ORDEM DO CLIENTE"
+        },
+        {
+          "text": "ORDER-OLD"
+        }
+      ],
+      "render": "fo",
+      "region": {
+        "x": 22,
+        "y": 304,
+        "width": 740,
+        "height": 13
+      },
+      "font_family": "Helvetica",
+      "font_size": 7,
+      "font_weight": "normal",
+      "line_height": 10,
+      "wrap": false,
+      "runs": [
+        {
+          "text": "HDN: ",
+          "font_family": "Helvetica",
+          "font_size": 8,
+          "font_weight": "bold"
+        },
+        {
+          "xpath": "/document/hdn",
+          "font_size": 7,
+          "font_weight": "normal",
+          "gap_after": 14
+        },
+        {
+          "text": "CDN: ",
+          "font_family": "Helvetica",
+          "font_size": 8,
+          "font_weight": "bold"
+        },
+        {
+          "xpath": "/document/cdn",
+          "font_size": 7,
+          "font_weight": "normal",
+          "gap_after": 14
+        },
+        {
+          "text": "CLIENTE: ",
+          "font_family": "Helvetica",
+          "font_size": 8,
+          "font_weight": "bold"
+        },
+        {
+          "xpath": "/document/client",
+          "font_size": 7,
+          "font_weight": "normal",
+          "gap_after": 14
+        },
+        {
+          "text": "ORDEM DO CLIENTE: ",
+          "font_family": "Helvetica",
+          "font_size": 8,
+          "font_weight": "bold"
+        },
+        {
+          "xpath": "/document/customer_order",
+          "font_size": 7,
+          "font_weight": "normal"
+        }
+      ]
+    },
+    {
+      "text": "NRD-OLD",
+      "xpath": "/document/nrd",
+      "render": "fo",
+      "region": {
+        "x": 22,
+        "y": 319,
+        "width": 740,
+        "height": 10
+      },
+      "font_size": 7,
+      "line_height": 9
+    },
+    {
+      "text": "CHECK-A",
+      "xpath": "/document/approved = 'true'",
+      "render": "fo",
+      "region": {
+        "x": 379,
+        "y": 348,
+        "width": 12,
+        "height": 13
+      },
+      "type": "checkbox",
+      "font_family": "DejaVu Sans",
+      "font_size": 10,
+      "line_height": 12,
+      "remove_graphics": [
+        "p1-g0008",
+        "p1-g0009",
+        "p1-g0010"
+      ]
+    },
+    {
+      "text": "CHECK-B",
+      "xpath": "/document/other = 'true'",
+      "render": "fo",
+      "region": {
+        "x": 569,
+        "y": 348,
+        "width": 12,
+        "height": 13
+      },
+      "type": "checkbox",
+      "font_family": "DejaVu Sans",
+      "font_size": 10,
+      "line_height": 12
+    }
+  ]
+}
